@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>InsightBot – Intelligent Document Chatbot</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+</head>
+
+<body>
+
+  <!-- Background particles -->
+  <div id="particles"></div>
+
+  <div class="container">
+
+    <!-- LEFT PANEL -->
+    <div class="left">
+      <h1><span>InsightBot</span></h1>
+      <p>
+        An intelligent chatbot that reads your documents and gives
+        accurate, data-backed answers in real time.
+      </p>
+
+      <ul class="features">
+        <li>Upload Excel & PDF</li>
+        <li>Instant insights</li>
+        <li>No hallucination answers</li>
+        <li>LLM-ready architecture</li>
+        <li>Built for real-world use</li>
+      </ul>
+    </div>
+
+    <!-- RIGHT PANEL -->
+    <div class="right">
+      <input type="file" id="fileInput">
+
+      <div id="chatBox"></div>
+
+      <div class="controls">
+        <input type="text" id="userInput" placeholder="Ask something from the document...">
+        <button onclick="sendMessage()">Send</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
